@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact-Form</title>
+    <link rel="stylesheet" href="portfoilio.css">
+</head>
+<body>
+    <section id="contact-me">
+      <form type="submit" id="contactform">
+        <div class="Conatin">
+          <label for="name">Name</label>
+          <input type="name" placeholder="Full name" required>
+          <label for="email">Email</label>
+          <input type="email" placeholder="email" required>
+          <label for="number">Number</label>
+          <input type="number" placeholder="Your number">
+          <label for="message">Message us </label>
+          <textarea name="" id="" placeholder="Send us a message"></textarea>
+          <select name="" id="Opt" required>
+            <option value=""> --Select a service--</option>
+            <option value=""> Graphic Design</option>
+            <option value=""> IT Support</option>
+            <option value=""> Digital Skill</option>
+            <option value=""> Data Entry</option>
+            <option value=""> Front End Website</option>
+          </select> 
+          <button>Submit</button> 
+          <a href="my portiofiilo.html" class="arrow">←</a>
+        </div>  
+      </form>
+    </section>
+
+
+  <script>
+  (function() {
+    // find your form inside #contact-me
+    const form = document.querySelector('#contact-me form');
+    if (!form) return; // safety: stop if form not found
+
+    // Create modal HTML once and append to document.body
+    const overlay = document.createElement('div');
+    overlay.className = 'modal-overlay';
+    overlay.innerHTML = `
+      <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+        <p id="confirmTitle">Are you sure you want to submit?</p>
+        <div class="modal-actions">
+          <button type="button" class="modal-btn modal-yes">Yes</button>
+          <button type="button" class="modal-btn modal-no">No</button>
+        </div>
+      </div>
+    `;
+    document.body.appendChild(overlay);
+
+    const yesBtn = overlay.querySelector('.modal-yes');
+    const noBtn  = overlay.querySelector('.modal-no');
+
+    // named handler so we can remove it later if needed
+    function submitHandler(e) {
+      e.preventDefault();        // stop real submission for now
+      overlay.style.display = 'flex'; // show modal (flex centers content)
+      // trap focus on Yes button so keyboard users can see
+      yesBtn.focus();
+    }
+
+    // attach submit handler
+    form.addEventListener('submit', submitHandler);
+
+    // close function
+    function closeModal() {
+      overlay.style.display = 'none';
+    }
+
+    // No: just close modal, keep form data intact
+    noBtn.addEventListener('click', function () {
+      closeModal();
+      // return focus to submit button for accessibility
+      const submitBtn = form.querySelector('button[type="submit"], button[action="submit"]');
+      if (submitBtn) submitBtn.focus();
+    });
+
+    // Yes: allow the form to proceed and submit for real
+    yesBtn.addEventListener('click', function () {
+      closeModal();
+      // remove our submit handler so calling form.submit() won't re-trigger the modal
+      form.removeEventListener('submit', submitHandler);
+      // submit the form programmatically
+      // (this will follow whatever `action` you have set on the form)
+      form.submit();
+    });
+
+    // Optional: close modal on ESC key
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape' && overlay.style.display === 'flex') closeModal();
+    });
+
+    // Optional: clicking outside the modal-box closes modal (click overlay)
+    overlay.addEventListener('click', function(ev) {
+      if (ev.target === overlay) closeModal();
+    });
+
+  })();
+</script>  
+</body>
+</html>

@@ -1,0 +1,556 @@
+body{
+    background-color: rgb(3, 3, 42);
+}
+
+
+:root{
+    --bg-color: rgb(3, 3, 42);
+    --second-bg-color: rgb(21, 3, 54);
+    --third-bg-color: rgb(28, 3, 69);
+}
+
+.navbar{
+    background-color: rgb(28, 3, 69);
+    padding: 8px;
+    margin-top: 0;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 100;
+}
+
+.navbar a{
+    text-decoration: none;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    margin: 18px;
+    padding: space-between;
+}
+
+#nav{
+    text-align: center;
+}
+
+.navbar a:hover{
+    color: goldenrod;
+    transition: 1s;
+}
+
+.Home{
+    background: var(  --second-bg-color);
+    padding-bottom: -10%;
+    padding-top: 10px;
+    min-height: 80vh;
+    padding-top: 10%;
+    margin-left: 13px;
+    margin-right: 13px;
+    border-radius: 10px;
+}
+
+.review{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-left: 10%;
+    margin-top: -10%;
+    line-height: 2px;
+}
+
+.recommand{
+    font-family: 'Franklin Gothic Medium', 
+    'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+    text-align: center;
+}
+
+small{
+    background-color: goldenrod;
+    font-family: 'Franklin Gothic Medium', 
+    'Arial Narrow', Arial, sans-serif;
+    font-size: 15px;
+    padding-left: 12px;
+    padding-right: 17px;
+    border-radius: 2px;
+}
+
+span{
+    color: gold;
+}
+
+p{
+    margin-left: 9%;
+    color: rgb(255, 255, 255);
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    font-size: 20px;
+}
+
+.pic{
+    height: 19rem;
+    width: 19rem;
+    margin-left: 67%;
+    margin-top: -15%;
+    border-radius: 50%;
+    box-shadow: 1px 1px 1px 3px gold;
+    display: flex;
+}
+
+.Box{
+    background-color: rgb(28, 6, 65);
+}
+
+h2{
+    color: goldenrod;
+    margin-left: 9%; 
+}
+
+h3{
+    color: goldenrod;
+    margin-left: 22px;
+}
+
+.Secondpic{
+    margin-left: 40px;
+    border-radius: 50%;
+    box-shadow: 1px 1px 1px 3px gold;
+    height: 190px;
+    width: 190px;
+    
+}
+
+.about-me{
+    color: goldenrod;
+    
+}
+
+.About{
+    display: flex;
+    margin-top: 24px;
+    align-items: center;
+    justify-content: center;
+    height: 110vh;
+    background: var(--third-bg-color);
+    margin-left: 13px;
+    margin-right: 13px;
+    border-radius: 10px;
+}
+
+#about, .txt{
+    margin-right: 2rem;
+}
+
+#my-services{
+    text-align: center;
+    margin-top: 2rem;
+    padding-top: 2rem;
+}
+
+.Services{
+   background: var(--second-bg-color);
+   border-radius: 10px;
+   margin-left: 13px;
+   margin-right: 13px;
+}
+
+h5{
+    color: goldenrod;
+    margin-left: 2rem;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container .Design{
+    border: 1px solid goldenrod;
+    margin: 9px;
+    margin-top: -13%;
+    border-radius: 5px;
+    flex: 1px 1px 30rem;
+    transition: .5s ease;
+    background-color: var(--bg-color);
+}
+
+.container .Design:hover{
+    cursor: pointer;
+    transform: scale(1.02);
+    background-color: var(--third-bg-color);
+}
+
+.carousel{
+    
+    display: flex;
+    overflow-x: auto;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+.carousel::-webkit-scrollbar{
+    display: none;
+}
+
+.group{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1px;
+    flex: 0 0 5em;
+    animation:  spin 15s infinite linear;
+}
+
+.card, img{
+    flex:  0 0 5em;
+    height: 8em;
+    width: 8em;
+    padding: .4rem;
+    border-radius: 10px;
+}
+
+@keyframes spin{
+    from{ translate: 0;}
+    to{ translate: -100%;}
+}
+
+.Project{
+    background: var(--third-bg-color);
+    height: 60vh;
+    margin-left: 13px;
+    margin-right: 13px;
+    margin-top: 5%;
+    border-radius: 10px;
+    padding-top: 10px;
+}
+
+.Conatin{
+    display: grid;
+    color: rgb(25, 2, 87);
+    max-width: 100%;
+    font-family: 'Franklin Gothic Medium', 
+    'Arial Narrow', Arial, sans-serif;
+    gap: .4cm;
+    height: 28em;
+    margin-left: 34%;
+    margin-top: 70px;
+    padding: 25px;
+    font-size: 16px;
+    background-color: whitesmoke;
+    border-radius: 10px;
+    outline: none;
+    text-decoration: none;
+    box-shadow: 1px 1px 2px 5px rgb(0, 0, 0);
+}
+
+.Conatin, input{
+    outline: 1px solid darkblue;
+}
+
+textarea{
+    resize: none;
+    border-radius: 5px;
+    outline: 1px solid darkblue;
+    height: 2em;
+}
+
+#Opt{
+    outline: 1px solid darkblue;
+    color: rgb(0, 0, 0);
+    border-radius: 5px;
+}
+
+button{
+    background-color: var(--second-bg-color);
+    color: rgb(255, 255, 255);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 15px;
+    border-radius: 5px;
+    height: .8cm;
+    width: 5cm;
+    margin-left: 20%;
+    outline: none;
+    border: none;
+    margin-top: -10px;
+}
+
+button:hover{
+    background-color: rgb(4, 4, 164);
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.arrow{
+    text-emphasis: none;
+    text-decoration: none;
+    text-align: center;
+    font-size: 29px;
+    color: rgb(13, 3, 101);
+}
+/* Quick Link anchor tag*/
+a{
+    color: white;
+    text-decoration: none;
+    line-height: 50px;
+}
+/* Quick Link anchor tag*/
+
+/* Modal JS*/
+.modal-overlay {
+  position: fixed;
+  inset: 0;                       
+  display: none;                  
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,0.55);   
+  z-index: 9999;
+}
+
+.modal-box {
+  background: #ffffff;
+  padding: 1.5rem 1.25rem;
+  border-radius: 12px;
+  max-width: 360px;
+  width: 90%;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  text-align: center;
+  font-family: inherit;
+}
+
+.modal-box p {
+  margin: 0 0 1rem 0;
+  font-size: 1.05rem;
+  color: #111;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+}
+
+.modal-btn {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.modal-yes {
+  background: #16a34a;  
+  color: #fff;
+}
+
+.modal-no {
+  background: #ef4444; 
+  color: #fff;
+}
+
+.modal-btn:focus {
+  outline: 3px solid rgba(225, 211, 11, 0.15);
+  outline-offset: 2px;
+}
+/* Media qurries fixed below */
+
+@media (max-width: 600px) {
+
+  /* Navbar */
+  .navbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .navbar a {
+    margin: 6px;
+    font-size: 14px;
+  }
+
+  /* Home Section */
+  .Home {
+    height: auto;
+    padding: 20px 10px;
+    text-align: center;
+  }
+  .review {
+    flex-direction: column;
+    margin-left: 0;
+    margin-top: 20px;
+    align-items: center;
+  }
+  .pic {
+    margin: 20px auto;
+    display: block;
+    height: 10rem;
+    width: 10rem;
+  }
+  /* About Section */
+  .About {
+    flex-direction: column;
+    height: auto;
+    padding: 20px 10px;
+    text-align: center;
+  }
+  #about, .txt {
+    margin-right: 0;
+  }
+  .Secondpic {
+    margin: 0 auto 15px;
+    height: 120px;
+    width: 120px;
+  }
+
+  /* Services */
+  .container {
+    flex-direction: column;
+    height: auto;
+  }
+  .container .Design {
+    margin-top: 15px;
+    width: 90%;
+  }
+
+  /* Projects / Carousel */
+  .carousel {
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+
+  /* Contact Form */
+  .Conatin {
+    width: 90%;
+    margin: 80px auto;
+    padding: 15px;
+  }
+  input, textarea, select, button {
+    width: 100%;
+  }
+}
+
+/* TABLETS*/
+@media (max-width: 780px) and (min-width: 601px) {
+
+  /* Navbar */
+  .navbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .navbar a {
+    margin: 10px;
+    font-size: 16px;
+  }
+
+  /* Home Section */
+  .Home {
+    height: auto;
+    padding: 40px 20px;
+    text-align: center;
+  }
+  .review {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-left: 0;
+    margin-top: 20px;
+  }
+  .pic {
+    margin: 0 auto;
+    height: 12rem;
+    width: 12rem;
+  }
+
+  /* About Section */
+  .About {
+    flex-direction: column;
+    height: auto;
+    padding: 30px 20px;
+    text-align: center;
+  }
+  .Secondpic {
+    margin: 0 auto 20px;
+    height: 150px;
+    width: 150px;
+  }
+
+  /* Services */
+  .container {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .container .Design {
+    flex: 1 1 45%;
+    margin: 10px;
+  }
+
+  /* Projects / Carousel */
+  .carousel {
+    margin-left: 15px;
+    margin-right: 15px;
+  }
+
+  /* Contact Form */
+  .Conatin {
+    width: 80%;
+    margin: 60px auto;
+  }
+}
+
+/*  SMALL LAPTOPS / DESKTOP ADJUST */
+@media (max-width: 1024px) and (min-width: 781px) {
+
+  /* Navbar */
+  .navbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  /* Home Section */
+  .Home {
+    padding: 60px 30px;
+    text-align: center;
+  }
+  .pic {
+    margin: 0 auto;
+    height: 13rem;
+    width: 13rem;
+  }
+
+  /* About Section */
+  .About {
+    flex-direction: row;
+    justify-content: center;
+    height: auto;
+    padding: 40px 30px;
+  }
+  .Secondpic {
+    margin: 0 20px 0 0;
+    height: 160px;
+    width: 160px;
+  }
+
+  /* Services */
+  .container {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .container .Design {
+    flex: 1 1 40%;
+    margin: 10px;
+  }
+
+  /* Projects / Carousel */
+  .carousel {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+
+  /* Contact Form */
+  .Conatin {
+    width: 70%;
+    margin: 50px auto;
+  }
+};
